@@ -1,0 +1,38 @@
+{
+    "total_transactions": 203769,
+    "total_edges": 234355,
+    "known_known_edges": 36624,
+    "unknown_involved_edges": 197731,
+    "illicit_illicit_edges": 998,
+    "licit_licit_edges": 33930,
+    "mixed_edges": 1696,
+    "observed_same_label_rate": 0.9536915683704674,
+    "random_mixing_same_label_reference": 0.9042729347301022,
+    "degree_by_class": [
+        {
+            "class_name": "Illicit",
+            "Transaction_Count": 4545,
+            "Mean_Degree": 2.012,
+            "Median_Degree": 1.0,
+            "P90_Degree": 2.0,
+            "Maximum_Degree": 177
+        },
+        {
+            "class_name": "Licit",
+            "Transaction_Count": 42019,
+            "Mean_Degree": 3.095,
+            "Median_Degree": 2.0,
+            "P90_Degree": 4.0,
+            "Maximum_Degree": 473
+        },
+        {
+            "class_name": "Unknown",
+            "Transaction_Count": 157205,
+            "Mean_Degree": 2.096,
+            "Median_Degree": 2.0,
+            "P90_Degree": 3.0,
+            "Maximum_Degree": 212
+        }
+    ],
+    "direction_interpretation": "Endpoints treated as connected; no money-flow direction assumed."
+}

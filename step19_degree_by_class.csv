@@ -1,0 +1,4 @@
+class_name,Transaction_Count,Mean_Degree,Median_Degree,P90_Degree,Maximum_Degree
+Illicit,4545,2.012,1.0,2.0,177
+Licit,42019,3.095,2.0,4.0,473
+Unknown,157205,2.096,2.0,3.0,212
